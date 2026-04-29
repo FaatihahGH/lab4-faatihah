@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "331411429909",
+    "project_id": "lab4-test-bab78",
+    "storage_bucket": "lab4-test-bab78.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:331411429909:android:631a690c122ed40888cc1c",
+        "android_client_info": {
+          "package_name": "com.example.lab4_faatihah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY8c063kxFFUp70ieCfiL6u8u6EZafp-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
